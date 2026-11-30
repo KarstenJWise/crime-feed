@@ -1,5 +1,133 @@
 [
  {
+  "id": "26923_1796037033_gfxiijon-man-and-woman-yelling-outside-provo-apartment",
+  "ts": 1796037033,
+  "title": "Man and woman yelling outside Provo apartment",
+  "address": "Building 3, N 40 W, Provo, UT 84604",
+  "category": "Disturbance",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1796037033_gfxiijon-man-and-woman-yelling-outside-provo-apartment"
+ },
+ {
+  "id": "26923_1796034350_ixiqhjnn-77-year-old-man-stuck-after-fall-near-provo",
+  "ts": 1796034350,
+  "title": "77-year-old man stuck after fall near Provo",
+  "address": "S 680 W, Provo, UT 84601",
+  "category": "Medical Emergency",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1796034350_ixiqhjnn-77-year-old-man-stuck-after-fall-near-provo"
+ },
+ {
+  "id": "26923_1796030689_arqbxvec-missing-child-with-disabilities-reported-in-orem",
+  "ts": 1796030689,
+  "title": "Missing child with disabilities reported in Orem",
+  "address": "W 1600 S, Orem, UT 84058",
+  "category": "Missing Person",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1796030689_arqbxvec-missing-child-with-disabilities-reported-in-orem"
+ },
+ {
+  "id": "26923_1796029586_irihulbv-traffic-stop-on-university-parkway-near-hotel",
+  "ts": 1796029586,
+  "title": "Traffic stop on University Parkway near hotel",
+  "address": "W University Pkwy, Orem, UT 84058",
+  "category": "Traffic",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1796029586_irihulbv-traffic-stop-on-university-parkway-near-hotel"
+ },
+ {
+  "id": "26923_1796028302_ajnfnakt-person-experiencing-chest-pain-in-orem",
+  "ts": 1796028302,
+  "title": "Person experiencing chest pain in Orem",
+  "address": "Alturas Cir, Orem, UT 84058",
+  "category": "Medical Emergency",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1796028302_ajnfnakt-person-experiencing-chest-pain-in-orem"
+ },
+ {
+  "id": "26923_1796023720_oxwtfuhz-officers-check-address-for-wanted-person",
+  "ts": 1796023720,
+  "title": "Officers check address for wanted person",
+  "address": "W 200 N, Provo, UT 84601",
+  "category": "Other Incidents",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1796023720_oxwtfuhz-officers-check-address-for-wanted-person"
+ },
+ {
+  "id": "26923_1796020696_wlsvmrzp-traffic-hazard-at-nevada-place-and-lakeview-parkway",
+  "ts": 1796020696,
+  "title": "Traffic hazard at Nevada Place and Lakeview Parkway",
+  "address": "Lakeview Pkwy, Provo, UT 84601",
+  "category": "Traffic",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1796020696_wlsvmrzp-traffic-hazard-at-nevada-place-and-lakeview-parkway"
+ },
+ {
+  "id": "26923_1796020029_ltsxutso-child-having-difficulty-breathing-being-taken-to-fire-station",
+  "ts": 1796020029,
+  "title": "Child having difficulty breathing being taken to fire station",
+  "address": "S 140 W St, Orem, UT 84058",
+  "category": "Medical Emergency",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1796020029_ltsxutso-child-having-difficulty-breathing-being-taken-to-fire-station"
+ },
+ {
+  "id": "26923_1796019618_kohojjih-welfare-check-for-missing-49-year-old-woman",
+  "ts": 1796019618,
+  "title": "Welfare check for missing 49-year-old woman",
+  "address": "S 1080 W, Provo, UT 84601",
+  "category": "Missing Person",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1796019618_kohojjih-welfare-check-for-missing-49-year-old-woman"
+ },
+ {
+  "id": "26923_1796018798_xtamninw-76-year-old-man-with-chest-pain-in-provo",
+  "ts": 1796018798,
+  "title": "76-year-old man with chest pain in Provo",
+  "address": "Nevada Ave, Provo, UT 84606",
+  "category": "Medical Emergency",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1796018798_xtamninw-76-year-old-man-with-chest-pain-in-provo"
+ },
+ {
+  "id": "26923_1796018480_rktrcbof-traffic-stop-at-400-west-and-800-north-in-orem",
+  "ts": 1796018480,
+  "title": "Traffic stop at 400 West and 800 North in Orem",
+  "address": "N 400 W St & 800 N, Orem, UT 84057",
+  "category": "Traffic",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1796018480_rktrcbof-traffic-stop-at-400-west-and-800-north-in-orem"
+ },
+ {
+  "id": "26923_1796017498_eiljvrno-person-reported-sick-at-north-terrace-drive-apartment",
+  "ts": 1796017498,
+  "title": "Person reported sick at North Terrace Drive apartment",
+  "address": "N Terrace Dr, Provo, UT 84604",
+  "category": "Medical Emergency",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1796017498_eiljvrno-person-reported-sick-at-north-terrace-drive-apartment"
+ },
+ {
+  "id": "26923_1796014673_swbuxhpu-vehicle-with-alabama-plates-reported-in-orem",
+  "ts": 1796014673,
+  "title": "Vehicle with Alabama plates reported in Orem",
+  "address": "UT-265 & S State St, Orem, UT 84058",
+  "category": "Suspicious Activity",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1796014673_swbuxhpu-vehicle-with-alabama-plates-reported-in-orem"
+ },
+ {
+  "id": "26923_1796014420_gkueprbs-suspicious-help-signals-near-university-parkway",
+  "ts": 1796014420,
+  "title": "Suspicious help signals near University Parkway",
+  "address": "E University Pkwy, Orem, UT 84058",
+  "category": "Suspicious Activity",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1796014420_gkueprbs-suspicious-help-signals-near-university-parkway"
+ },
+ {
+  "id": "26923_1796013371_ymprctvy-tracker-shows-possibly-stolen-bike-near-provo",
+  "ts": 1796013371,
+  "title": "Tracker shows possibly stolen bike near Provo",
+  "address": "W 950 N, Provo, UT 84601",
+  "category": "Theft Report",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1796013371_ymprctvy-tracker-shows-possibly-stolen-bike-near-provo"
+ },
+ {
+  "id": "26923_1796008196_owiqjzsi-fire-alarm-at-courtyard-at-jamestown",
+  "ts": 1796008196,
+  "title": "Fire alarm at Courtyard at Jamestown",
+  "address": "N 100 E St, Provo, UT 84604",
+  "category": "Fire",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1796008196_owiqjzsi-fire-alarm-at-courtyard-at-jamestown"
+ },
+ {
   "id": "12042-5936_1796004965_fknmhspk-crash-alert-at-7-eleven-on-north-trans-boulevard",
   "ts": 1796004965,
   "title": "Crash alert at 7-Eleven on North Trans Boulevard",
@@ -190,133 +318,5 @@
   "address": "W 1440 N, Provo, UT 84601",
   "category": "Medical Emergency",
   "link": "https://www.crimeradar.us/provo-ut/12042-5936_1795983776_bcpihaef-50-year-old-male-unresponsive-since-yesterday-at-group-home"
- },
- {
-  "id": "26923_1795982366_gwhdhjlp-female-faints-and-complains-of-neck-pain-after-flu",
-  "ts": 1795982366,
-  "title": "Female faints and complains of neck pain after flu",
-  "address": "Cobblestone Dr b11, Provo, UT 84604",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795982366_gwhdhjlp-female-faints-and-complains-of-neck-pain-after-flu"
- },
- {
-  "id": "26923_1795981806_cggkcavp-vehicle-stuck-in-snow-blocking-stewart-road-traffic",
-  "ts": 1795981806,
-  "title": "Vehicle stuck in snow blocking Stewart Road traffic",
-  "address": "E Stewart Rd, Provo, UT 84604",
-  "category": "Traffic",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795981806_cggkcavp-vehicle-stuck-in-snow-blocking-stewart-road-traffic"
- },
- {
-  "id": "26923_1795981056_emncxhak-officer-checks-silver-car-with-no-license-plate",
-  "ts": 1795981056,
-  "title": "Officer checks silver car with no license plate",
-  "address": "N 800 W St, Provo, UT 84601",
-  "category": "Suspicious Activity",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795981056_emncxhak-officer-checks-silver-car-with-no-license-plate"
- },
- {
-  "id": "26923_1795979167_jdwmowfo-residential-fire-alarm-on-north-number-withheld-east-in-provo",
-  "ts": 1795979167,
-  "title": "Residential fire alarm on North (number withheld) East in Provo",
-  "address": "N 700 E St, Provo, UT 84604",
-  "category": "Fire",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795979167_jdwmowfo-residential-fire-alarm-on-north-number-withheld-east-in-provo"
- },
- {
-  "id": "26923_1795979148_jwtejlxj-woman-with-shortness-of-breath-at-provo-food-bank",
-  "ts": 1795979148,
-  "title": "Woman with shortness of breath at Provo food bank",
-  "address": "S Freedom Blvd, Provo, UT 84601",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795979148_jwtejlxj-woman-with-shortness-of-breath-at-provo-food-bank"
- },
- {
-  "id": "12042-1838_1795978403_nfvrtzjl-traffic-stop-on-vehicle-at-272-northbound-off-ramp",
-  "ts": 1795978403,
-  "title": "Traffic stop on vehicle at 272 northbound off-ramp",
-  "address": "W & 800 N, Orem, UT 84057",
-  "category": "Traffic",
-  "link": "https://www.crimeradar.us/orem-ut/12042-1838_1795978403_nfvrtzjl-traffic-stop-on-vehicle-at-272-northbound-off-ramp"
- },
- {
-  "id": "12042-6206_1795978344_jljwpzij-vehicle-burglary-reported-on-south-720-west",
-  "ts": 1795978344,
-  "title": "Vehicle burglary reported on South 720 West",
-  "address": "S 720 W, Provo, UT 84601",
-  "category": "Break-In",
-  "link": "https://www.crimeradar.us/provo-ut/12042-6206_1795978344_jljwpzij-vehicle-burglary-reported-on-south-720-west"
- },
- {
-  "id": "12042-6206_1795978316_zwboxfwa-male-reported-suicidal-near-provo",
-  "ts": 1795978316,
-  "title": "Male reported suicidal near Provo",
-  "address": "S 810 E, Provo, UT 84606",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/provo-ut/12042-6206_1795978316_zwboxfwa-male-reported-suicidal-near-provo"
- },
- {
-  "id": "12042-6206_1795977009_ooofwtls-person-stranded-with-dead-motorized-wheelchair-in-provo",
-  "ts": 1795977009,
-  "title": "Person stranded with dead motorized wheelchair in Provo",
-  "address": "S 650 W, Provo, UT 84601",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/provo-ut/12042-6206_1795977009_ooofwtls-person-stranded-with-dead-motorized-wheelchair-in-provo"
- },
- {
-  "id": "26923_1795975136_jfcalbia-traffic-stop-on-north-state-street",
-  "ts": 1795975136,
-  "title": "Traffic stop on North State Street",
-  "address": "N State St, Orem, UT 84057",
-  "category": "Traffic",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795975136_jfcalbia-traffic-stop-on-north-state-street"
- },
- {
-  "id": "26923_1795973885_tlracsec-apple-watch-fall-detection-triggers-welfare-check-in-orem",
-  "ts": 1795973885,
-  "title": "Apple Watch fall detection triggers welfare check in Orem",
-  "address": "N 800 W, Orem, UT 84057",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795973885_tlracsec-apple-watch-fall-detection-triggers-welfare-check-in-orem"
- },
- {
-  "id": "26923_1795973285_nnswbjhh-traffic-stop-for-revoked-registration-and-license",
-  "ts": 1795973285,
-  "title": "Traffic stop for revoked registration and license",
-  "address": "N State St, Orem, UT 84057",
-  "category": "Traffic",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795973285_nnswbjhh-traffic-stop-for-revoked-registration-and-license"
- },
- {
-  "id": "26923_1795969576_qhpjymkd-traffic-stop-on-white-ford-f-150-in-parking-lot",
-  "ts": 1795969576,
-  "title": "Traffic stop on white Ford F-150 in parking lot",
-  "address": "S 800 E, Orem, UT 84097",
-  "category": "Traffic",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795969576_qhpjymkd-traffic-stop-on-white-ford-f-150-in-parking-lot"
- },
- {
-  "id": "26923_1795964354_pgdkdvve-man-in-alcohol-withdrawal-acts-aggressively-at-treatment-center",
-  "ts": 1795964354,
-  "title": "Man in alcohol withdrawal acts aggressively at treatment center",
-  "address": "E 800 N, Orem, UT 84097",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795964354_pgdkdvve-man-in-alcohol-withdrawal-acts-aggressively-at-treatment-center"
- },
- {
-  "id": "26923_1795955354_qzgqutct-63-year-old-woman-with-possible-stroke-and-slurred-speech",
-  "ts": 1795955354,
-  "title": "63-year-old woman with possible stroke and slurred speech",
-  "address": "N 840 E, Orem, UT 84097",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795955354_qzgqutct-63-year-old-woman-with-possible-stroke-and-slurred-speech"
- },
- {
-  "id": "26923_1795954605_dzcolbbu-white-suv-driving-without-lights-in-brigham-square",
-  "ts": 1795954605,
-  "title": "White SUV driving without lights in Brigham Square",
-  "address": "Brigham Square, Provo, UT 84604",
-  "category": "Suspicious Activity",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795954605_dzcolbbu-white-suv-driving-without-lights-in-brigham-square"
  }
 ]
