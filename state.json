@@ -1,5 +1,165 @@
 [
  {
+  "id": "12042-5936_1796004965_fknmhspk-crash-alert-at-7-eleven-on-north-trans-boulevard",
+  "ts": 1796004965,
+  "title": "Crash alert at 7-Eleven on North Trans Boulevard",
+  "address": "N, Provo, UT 84604",
+  "category": "Traffic",
+  "link": "https://www.crimeradar.us/provo-ut/12042-5936_1796004965_fknmhspk-crash-alert-at-7-eleven-on-north-trans-boulevard"
+ },
+ {
+  "id": "26923_1796002981_dccpwjlf-officers-assist-with-hotel-room-search-warrant",
+  "ts": 1796002981,
+  "title": "Officers assist with hotel room search warrant",
+  "address": "W University Pkwy, Orem, UT 84058",
+  "category": "Other Incidents",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1796002981_dccpwjlf-officers-assist-with-hotel-room-search-warrant"
+ },
+ {
+  "id": "26923_1796002552_voxbgtsc-person-with-abdominal-pain-at-provo-apartment",
+  "ts": 1796002552,
+  "title": "Person with abdominal pain at Provo apartment",
+  "address": "Canyon Meadow Dr Apt 1, Provo, UT 84606",
+  "category": "Medical Emergency",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1796002552_voxbgtsc-person-with-abdominal-pain-at-provo-apartment"
+ },
+ {
+  "id": "26923_1796002475_fblysour-traffic-stop-on-southbound-off-ramp-in-cedar-fort",
+  "ts": 1796002475,
+  "title": "Traffic stop on southbound off-ramp in Cedar Fort",
+  "address": "W 1600 N, Orem, UT 84057",
+  "category": "Traffic",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1796002475_fblysour-traffic-stop-on-southbound-off-ramp-in-cedar-fort"
+ },
+ {
+  "id": "26923_1796002380_umbujeff-woman-locked-out-at-apartment-as-husband-has-heart-issues",
+  "ts": 1796002380,
+  "title": "Woman locked out at apartment as husband has heart issues",
+  "address": "W 780 N, Orem, UT 84057",
+  "category": "Medical Emergency",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1796002380_umbujeff-woman-locked-out-at-apartment-as-husband-has-heart-issues"
+ },
+ {
+  "id": "26923_1796001774_jsjhplbm-male-receives-cpr-at-industrial-parkway-in-provo",
+  "ts": 1796001774,
+  "title": "Male receives CPR at industrial parkway in Provo",
+  "address": "S Industrial Pkwy, Provo, UT 84606",
+  "category": "Medical Emergency",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1796001774_jsjhplbm-male-receives-cpr-at-industrial-parkway-in-provo"
+ },
+ {
+  "id": "26923_1795996802_vrsllsqq-reports-of-ongoing-screaming-in-orem-apartment",
+  "ts": 1795996802,
+  "title": "Reports of ongoing screaming in Orem apartment",
+  "address": "W 1480 N St building l, Orem, UT 84057",
+  "category": "Domestic Dispute",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1795996802_vrsllsqq-reports-of-ongoing-screaming-in-orem-apartment"
+ },
+ {
+  "id": "26923_1795996535_sounztps-woman-refused-to-leave-home-on-east-100-north",
+  "ts": 1795996535,
+  "title": "Woman refused to leave home on East 100 North",
+  "address": "E 100 N, Orem, UT 84057",
+  "category": "Suspicious Activity",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1795996535_sounztps-woman-refused-to-leave-home-on-east-100-north"
+ },
+ {
+  "id": "26923_1795995886_ollsirvx-light-smoke-reported-in-park-avenue-apartment",
+  "ts": 1795995886,
+  "title": "Light smoke reported in Park Avenue apartment",
+  "address": "E Pk Ave, Orem, UT 84097",
+  "category": "Fire",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1795995886_ollsirvx-light-smoke-reported-in-park-avenue-apartment"
+ },
+ {
+  "id": "26923_1795995680_ogukaexs-child-with-elevated-troponin-transported-to-utah-hospital",
+  "ts": 1795995680,
+  "title": "Child with elevated troponin transported to Utah hospital",
+  "address": "N 500 W, Provo, UT 84604",
+  "category": "Medical Emergency",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1795995680_ogukaexs-child-with-elevated-troponin-transported-to-utah-hospital"
+ },
+ {
+  "id": "12042-2261_1795995541_kjqufwpy-ems-crew-assists-with-patient-lift-at-orem-residence",
+  "ts": 1795995541,
+  "title": "EMS crew assists with patient lift at Orem residence",
+  "address": "N 950 W St, Orem, UT 84057",
+  "category": "Medical Emergency",
+  "link": "https://www.crimeradar.us/orem-ut/12042-2261_1795995541_kjqufwpy-ems-crew-assists-with-patient-lift-at-orem-residence"
+ },
+ {
+  "id": "26923_1795995380_lixqipkn-car-left-running-nearly-starts-fire-in-parking-garage",
+  "ts": 1795995380,
+  "title": "Car left running nearly starts fire in parking garage",
+  "address": "E University Pkwy, Orem, UT 84097",
+  "category": "Fire",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1795995380_lixqipkn-car-left-running-nearly-starts-fire-in-parking-garage"
+ },
+ {
+  "id": "26923_1795994972_bqwjflnk-smoke-reported-in-number-withheld-floor-hallway-near-east-park-avenue-in-orem",
+  "ts": 1795994972,
+  "title": "Smoke reported in (number withheld) floor hallway near East Park Avenue in Orem",
+  "address": "E Pk Ave, Orem, UT 84097",
+  "category": "Fire",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1795994972_bqwjflnk-smoke-reported-in-number-withheld-floor-hallway-near-east-park-avenue-in-orem"
+ },
+ {
+  "id": "26923_1795994871_wyzczykt-traffic-stop-near-800-north-and-1200-west-in-orem",
+  "ts": 1795994871,
+  "title": "Traffic stop near 800 North and 1200 West in Orem",
+  "address": "W & 800 N, Orem, UT 84057",
+  "category": "Traffic",
+  "link": "https://www.crimeradar.us/orem-ut/26923_1795994871_wyzczykt-traffic-stop-near-800-north-and-1200-west-in-orem"
+ },
+ {
+  "id": "12042-6206_1795989732_sgzaynla-two-car-crash-at-lakeview-parkway-intersection",
+  "ts": 1795989732,
+  "title": "Two-car crash at Lakeview Parkway intersection",
+  "address": "University Ave & Lakeview Pkwy, Provo, UT 84606",
+  "category": "Traffic",
+  "link": "https://www.crimeradar.us/provo-ut/12042-6206_1795989732_sgzaynla-two-car-crash-at-lakeview-parkway-intersection"
+ },
+ {
+  "id": "26923_1795989647_rfgdwtxy-traffic-stop-on-south-california-avenue",
+  "ts": 1795989647,
+  "title": "Traffic stop on South California Avenue",
+  "address": "California Ave, Provo, UT 84606",
+  "category": "Traffic",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1795989647_rfgdwtxy-traffic-stop-on-south-california-avenue"
+ },
+ {
+  "id": "12042-6206_1795988278_tulpqogm-man-assaults-daughter-during-family-dispute",
+  "ts": 1795988278,
+  "title": "Man assaults daughter during family dispute",
+  "address": "S 2280 W, Provo, UT 84601",
+  "category": "Domestic Dispute",
+  "link": "https://www.crimeradar.us/provo-ut/12042-6206_1795988278_tulpqogm-man-assaults-daughter-during-family-dispute"
+ },
+ {
+  "id": "26923_1795987747_rkkntrkv-young-woman-with-numb-right-leg-unable-to-lift-it",
+  "ts": 1795987747,
+  "title": "Young woman with numb right leg unable to lift it",
+  "address": "E 900 S, Provo, UT 84606",
+  "category": "Medical Emergency",
+  "link": "https://www.crimeradar.us/provo-ut/26923_1795987747_rkkntrkv-young-woman-with-numb-right-leg-unable-to-lift-it"
+ },
+ {
+  "id": "12042-6206_1795987231_agnlnqwu-suspicious-person-kicking-bushes-at-provo-home",
+  "ts": 1795987231,
+  "title": "Suspicious person kicking bushes at Provo home",
+  "address": "W 920 S, Provo, UT 84601",
+  "category": "Suspicious Activity",
+  "link": "https://www.crimeradar.us/provo-ut/12042-6206_1795987231_agnlnqwu-suspicious-person-kicking-bushes-at-provo-home"
+ },
+ {
+  "id": "12042-6206_1795986904_hnsipqrc-officer-conducts-traffic-stop-on-north-state-street",
+  "ts": 1795986904,
+  "title": "Officer conducts traffic stop on North State Street",
+  "address": "N State St, Provo, UT 84604",
+  "category": "Traffic",
+  "link": "https://www.crimeradar.us/provo-ut/12042-6206_1795986904_hnsipqrc-officer-conducts-traffic-stop-on-north-state-street"
+ },
+ {
   "id": "26923_1795984095_kivxulug-car-with-flat-tire-on-highway-off-ramp-shoulder",
   "ts": 1795984095,
   "title": "Car with flat tire on highway off-ramp shoulder",
@@ -158,165 +318,5 @@
   "address": "Brigham Square, Provo, UT 84604",
   "category": "Suspicious Activity",
   "link": "https://www.crimeradar.us/provo-ut/26923_1795954605_dzcolbbu-white-suv-driving-without-lights-in-brigham-square"
- },
- {
-  "id": "26923_1795950741_cncampyb-man-with-breathing-issues-acts-oddly-in-orem-hotel-room",
-  "ts": 1795950741,
-  "title": "Man with breathing issues acts oddly in Orem hotel room",
-  "address": "W 1250 S, Orem, UT 84058",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795950741_cncampyb-man-with-breathing-issues-acts-oddly-in-orem-hotel-room"
- },
- {
-  "id": "26923_1795947962_ztdpiafh-65-year-old-woman-ill-with-breathing-trouble-and-vomiting",
-  "ts": 1795947962,
-  "title": "65-year-old woman ill with breathing trouble and vomiting",
-  "address": "E 50 S, Provo, UT 84606",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795947962_ztdpiafh-65-year-old-woman-ill-with-breathing-trouble-and-vomiting"
- },
- {
-  "id": "26923_1795947345_fbmelbij-22-year-old-woman-with-sudden-headache-in-orem",
-  "ts": 1795947345,
-  "title": "22-year-old woman with sudden headache in Orem",
-  "address": "W 600 S St, Orem, UT 84058",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795947345_fbmelbij-22-year-old-woman-with-sudden-headache-in-orem"
- },
- {
-  "id": "26923_1795942933_jhmdowxm-commercial-fire-alarm-at-spring-creek-condos",
-  "ts": 1795942933,
-  "title": "Commercial fire alarm at Spring Creek Condos",
-  "address": "E 1320 S, Provo, UT 84606",
-  "category": "Fire",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795942933_jhmdowxm-commercial-fire-alarm-at-spring-creek-condos"
- },
- {
-  "id": "26923_1795941950_fkhbhmkf-22-year-old-male-overdoses-on-thc-gummies-in-orem",
-  "ts": 1795941950,
-  "title": "22-year-old male overdoses on THC gummies in Orem",
-  "address": "W 675 N, Orem, UT 84057",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795941950_fkhbhmkf-22-year-old-male-overdoses-on-thc-gummies-in-orem"
- },
- {
-  "id": "26923_1795938132_rdgyjkra-violent-male-patient-with-hallucinations-at-care-facility",
-  "ts": 1795938132,
-  "title": "Violent male patient with hallucinations at care facility",
-  "address": "East Canyon Parkway, Orem, Utah 84097, United States",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795938132_rdgyjkra-violent-male-patient-with-hallucinations-at-care-facility"
- },
- {
-  "id": "26923_1795937266_cjydqdij-teens-reported-trespassing-at-orem-mall-garage",
-  "ts": 1795937266,
-  "title": "Teens reported trespassing at Orem Mall garage",
-  "address": "E University Pkwy, Orem, UT 84097",
-  "category": "Suspicious Activity",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795937266_cjydqdij-teens-reported-trespassing-at-orem-mall-garage"
- },
- {
-  "id": "26923_1795936846_lnvekzkg-loud-music-complaint-on-west-pheasant-run-drive",
-  "ts": 1795936846,
-  "title": "Loud music complaint on West Pheasant Run Drive",
-  "address": "W Pheasant Run Dr, Orem, UT 84058",
-  "category": "Disturbance",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795936846_lnvekzkg-loud-music-complaint-on-west-pheasant-run-drive"
- },
- {
-  "id": "12042-1838_1795936280_mopkaiin-officer-requests-backup-with-pedestrian-contact",
-  "ts": 1795936280,
-  "title": "Officer requests backup with pedestrian contact",
-  "address": "W 800 N, Orem, UT 84057",
-  "category": "Suspicious Activity",
-  "link": "https://www.crimeradar.us/orem-ut/12042-1838_1795936280_mopkaiin-officer-requests-backup-with-pedestrian-contact"
- },
- {
-  "id": "26923_1795936106_jlwqzgoz-teen-girl-jumps-from-second-floor-railing-with-no-injuries",
-  "ts": 1795936106,
-  "title": "Teen girl jumps from second-floor railing with no injuries",
-  "address": "N Imperial Way, Provo, UT 84604",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795936106_jlwqzgoz-teen-girl-jumps-from-second-floor-railing-with-no-injuries"
- },
- {
-  "id": "26923_1795936049_pmbcqood-scooter-theft-under-investigation-near-campus-bridge",
-  "ts": 1795936049,
-  "title": "Scooter theft under investigation near campus bridge",
-  "address": "E Phillips Ln, Provo, UT 84604",
-  "category": "Theft Report",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795936049_pmbcqood-scooter-theft-under-investigation-near-campus-bridge"
- },
- {
-  "id": "26923_1795934716_shennutj-scooter-taken-and-loaded-into-truck-near-heritage-area",
-  "ts": 1795934716,
-  "title": "Scooter taken and loaded into truck near Heritage area",
-  "address": "W 3700 N, Provo, UT 84604",
-  "category": "Theft Report",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795934716_shennutj-scooter-taken-and-loaded-into-truck-near-heritage-area"
- },
- {
-  "id": "26923_1795934172_cjfwpzgf-traffic-stop-at-maverik-on-center-street",
-  "ts": 1795934172,
-  "title": "Traffic stop at Maverik on Center Street",
-  "address": "W Center St, Provo, UT 84601",
-  "category": "Traffic",
-  "link": "https://www.crimeradar.us/provo-ut/26923_1795934172_cjfwpzgf-traffic-stop-at-maverik-on-center-street"
- },
- {
-  "id": "12042-1838_1795931346_uupukoin-crash-reported-just-north-of-mile-marker-2705",
-  "ts": 1795931346,
-  "title": "Crash reported just north of mile marker 2705",
-  "address": "I-15 Mile 270.5, Orem, UT 84058",
-  "category": "Traffic",
-  "link": "https://www.crimeradar.us/orem-ut/12042-1838_1795931346_uupukoin-crash-reported-just-north-of-mile-marker-2705"
- },
- {
-  "id": "12042-2261_1795930521_knhnmrre-23-year-old-man-with-pain-transported-between-hospitals",
-  "ts": 1795930521,
-  "title": "23-year-old man with pain transported between hospitals",
-  "address": "N 500 W, Provo, UT 84604",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/provo-ut/12042-2261_1795930521_knhnmrre-23-year-old-man-with-pain-transported-between-hospitals"
- },
- {
-  "id": "12042-1838_1795927632_pygxhhgq-debris-damages-vehicles-on-i-15-near-mile-marker-273",
-  "ts": 1795927632,
-  "title": "Debris damages vehicles on I-15 near mile marker 273",
-  "address": "I-15 Mile 273, Orem, UT 84057",
-  "category": "Traffic",
-  "link": "https://www.crimeradar.us/orem-ut/12042-1838_1795927632_pygxhhgq-debris-damages-vehicles-on-i-15-near-mile-marker-273"
- },
- {
-  "id": "12042-1838_1795924500_krhifect-reckless-driving-complaint-on-i-15-near-mile-265",
-  "ts": 1795924500,
-  "title": "Reckless driving complaint on I-15 near mile 265",
-  "address": "I-15 Mile 265, Provo, UT 84601",
-  "category": "Traffic",
-  "link": "https://www.crimeradar.us/provo-ut/12042-1838_1795924500_krhifect-reckless-driving-complaint-on-i-15-near-mile-265"
- },
- {
-  "id": "26923_1795923602_cejxqwik-vehicle-fails-to-stop-at-south-and-600-west",
-  "ts": 1795923602,
-  "title": "Vehicle fails to stop at South and 600 West",
-  "address": "W, Orem, UT 84057",
-  "category": "Traffic",
-  "link": "https://www.crimeradar.us/orem-ut/26923_1795923602_cejxqwik-vehicle-fails-to-stop-at-south-and-600-west"
- },
- {
-  "id": "12042-6210_1795922232_tpcimypd-female-threatens-to-commit-suicide-in-orem",
-  "ts": 1795922232,
-  "title": "Female threatens to commit suicide in Orem",
-  "address": "S 1170 W, Orem, UT 84058",
-  "category": "Medical Emergency",
-  "link": "https://www.crimeradar.us/orem-ut/12042-6210_1795922232_tpcimypd-female-threatens-to-commit-suicide-in-orem"
- },
- {
-  "id": "12042-6206_1795922231_afqbkknj-officer-standby-for-tenant-eviction-in-provo",
-  "ts": 1795922231,
-  "title": "Officer standby for tenant eviction in Provo",
-  "address": "400 S, Provo, UT 84601",
-  "category": "Other Incidents",
-  "link": "https://www.crimeradar.us/provo-ut/12042-6206_1795922231_afqbkknj-officer-standby-for-tenant-eviction-in-provo"
  }
 ]
